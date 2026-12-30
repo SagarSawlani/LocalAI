@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+# Index built from files on the phone. Never commit it.
+backend/data/
+*.log
